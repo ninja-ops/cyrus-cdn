@@ -1,2 +1,1 @@
 # EAninja revoked device ids (one per line)
-samsung a05
