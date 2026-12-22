@@ -1,4 +1,3 @@
 # EAninja revoked device ids (one per line)
-24dfeac4e3b9bf14
 evvu
 samsung a05
