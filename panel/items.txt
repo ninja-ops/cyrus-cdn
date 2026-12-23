@@ -1,0 +1,3 @@
+# online panel extras: <flag>|<Label> per line
+# payload fetches this file each launch -> files/cyrus_panel.cfg -> extra checkboxes in COMBAT page
+# built-in toggles: aimassist_on, esp_on, recoil_on, spread_on, quickscope_on, chams_start, chams_yellow, kick_on, ace_on
