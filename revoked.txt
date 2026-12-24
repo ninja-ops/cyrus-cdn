@@ -1,1 +1,2 @@
 # EAninja revoked device ids (one per line)
+k:ae6815c00d516a6047f80351
